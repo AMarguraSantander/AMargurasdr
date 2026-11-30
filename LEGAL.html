@@ -359,6 +359,24 @@
             text-transform: uppercase;
         }
 
+        .enlace-indice {
+            color: var(--granate);
+            font-weight: 600;
+            text-decoration: underline;
+            text-decoration-color: var(--dorado);
+            text-underline-offset: 3px;
+            transition: color 0.25s ease, background-color 0.25s ease, text-decoration-color 0.25s ease;
+            border-radius: 2px;
+            padding: 0 2px;
+        }
+
+        .enlace-indice:hover,
+        .enlace-indice:focus-visible {
+            color: var(--granate-oscuro);
+            background-color: rgba(184, 151, 88, 0.18);
+            text-decoration-color: var(--granate);
+            outline: none;
+        }
         /* --- RESPONSIVE --- */
         @media (max-width: 600px) {
             .legal-header h1 { font-size: 1.65rem; letter-spacing: 2px; }
@@ -433,7 +451,9 @@
             <div class="legal-content">
                 <p>
                     En el presente Aviso Legal, el Usuario podrá encontrar toda la información relativa a las condiciones legales que definen las relaciones entre los usuarios y el responsable de la página web accesible en la dirección URL:
-                    <strong>https://amargurasantander.github.io/AMargurasdr/index.html</strong>
+                    <a href="https://amargurasantander.github.io/AMargurasdr/index.htm" class="enlace-indice" target="_blank" rel="noopener noreferrer">
+                        https://amargurasantander.github.io/AMargurasdr/index.htm
+                    </a>
                 </p>
 
                 <h3>Datos del responsable</h3>
